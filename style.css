@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: url(fonts/futura-pt-webfont.zip);
+}
+
+header {
+    z-index: 999;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 80px;
+}
+
+.logo {
+  width: 300px;
+  height: auto;
+}
+
+.link-items a {
+  color: #fff;
+  text-decoration: none;
+  padding: 90px 10px 90px 80px;
+}
+
+.link-items a.no {
+  color: #E44C09;
+}
+
+.link-items a:hover {
+  color: #E44C09;
+}
